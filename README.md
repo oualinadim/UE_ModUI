@@ -72,17 +72,18 @@ a solid foundation you can drop into any game project so your menus are ready ri
 
 Inside the `mod_System` folder, you will find several subfolders Here are the key ones to know:
 
-* **`widgets/`** — Contains the main demonstration widgets.
+* **`widgets/`**  Contains the main demonstration widgets.
   * **`WB_MainMenu`**: The complete demo menu showcasing all integrated features.
-* **`Base_Widget/`** — Contains all the reusable building blocks designed to be easily dropped into any menu.
-  * **`WB_BaseButton_annimated`**: The core button of the modular system. Edit this single widget once, and **every button using it across your project updates automatically**.
-  * The other widgets in this folder work the exact same way—they are modular pieces meant to be combined to build full menus.
-* **`commonstyles/`** — Contains the Blueprints controlling the styling (buttons, text, etc.). You can customize them or add new style Blueprints to match your game's art direction.
+* **`Base_Widget/`**  Contains all the reusable building blocks designed to be easily dropped into any menu.
+  * **`WB_BaseButton_annimated`**: The core button of the modular system. Edit this single widget once, and **every button using it across your project updates automatically**
+  * The other widgets in this folder work the exact same way they are modular pieces meant to be combined to build full menus.
+* **`commonstyles/`**  Contains the Blueprints controlling the styling (buttons, text, etc.). You can customize them or add new style Blueprints to match your game's art direction
 
 ## Challenges & Bugs I Fixed
 
-* **Widget Animations:** I had never worked with Unreal Engine widget animations before, so figuring out how to animate menus and buttons cleanly was a big learning curve.
-* **Shipping / Packaging for Windows:** I ran into issues when packaging the project for release. Re-downloading and reinstalling the Windows SDK for Unreal Engine fixed the shipping error.
+* **Widget Animations:** I had never worked with Unreal Engine widget animations before, so figuring out how to animate menus and buttons cleanly was a big learning curve
+* **Shipping / Packaging for Windows:** I ran into issues when packaging the project for release
+Redownloading and reinstalling the Windows SDK for Unreal Engine fixed the shipping error
 
 ## AI Disclosure
 
