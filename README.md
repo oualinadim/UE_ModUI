@@ -16,13 +16,16 @@ Download the Windows build from itch.io and run **`UE_ModUI.exe`**:
 
 ---
 
-## ✨ Why I Made This
+##  Why I Made This
 
-After working on several game projects in Unreal Engine, I realized I had never taken the time to build a truly clean, complete, and reusable menu system. I got tired of redoing the same UI work over and over, so I created **UE-ModUI**: a solid foundation you can drop into any game project so your menus are ready right away.
+After working on several game projects in Unreal Engine
+I realized I had never taken the time to build a truly clean complete and reusable menu system
+I got tired of redoing the same UI work over and over so I created **UE-ModUI**
+a solid foundation you can drop into any game project so your menus are ready right away
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 * **Engine:** Unreal Engine 5.5
 * **Languages:** Blueprints & C++
