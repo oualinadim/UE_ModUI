@@ -28,7 +28,7 @@ Instead of spending 4 to 5 hours building a basic functional menu from scratch e
 
 Want to test it without opening Unreal Engine?  
 Download the Window build from itch.io and run **`UE_ModUI.exe`**:  
-👉 **[Play / Download UE-ModUI on itch.io](https://nadimoua.itch.io/ue-modui)**
+ **[Play / Download UE-ModUI on itch.io](https://nadimoua.itch.io/ue-modui)**
 
 ---
 
@@ -49,7 +49,7 @@ a solid foundation you can drop into any game project so your menus are ready ri
 
 ---
 
-## 🚀 How to Run and Install
+##  How to Run and Install
 
 ### Option 1: Try the Demo (Window)
 1. Go to [nadimoua.itch.io/ue-modui](https://nadimoua.itch.io/ue-modui)
@@ -68,7 +68,7 @@ a solid foundation you can drop into any game project so your menus are ready ri
    * `mod_System`
    * `Movies`
 
-## 📂 How to Use the Project
+##  How to Use the Project
 
 Inside the `mod_System` folder, you will find several subfolders Here are the key ones to know:
 
