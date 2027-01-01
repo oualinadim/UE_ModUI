@@ -1,5 +1,3 @@
-# UE_ModUI
-I built a Modular UI Widget System in Unreal Engine 5.5 to solve the repetitive work of setting up game menus and HUDs from scratch
 
 # UE-ModUI — Modular UI Widget System for Unreal Engine 5.5
 
@@ -10,7 +8,7 @@ Instead of spending 4 to 5 hours building a basic, functional menu from scratch 
 
 ---
 
-## 🎮 Live Demo
+##  Live Demo
 
 Want to test it without opening Unreal Engine?  
 Download the Windows build from itch.io and run **`UE_ModUI.exe`**:  
