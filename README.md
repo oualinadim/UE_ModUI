@@ -1,5 +1,5 @@
 
-# UE-ModUI  Modular UI Widget System for Unreal Engine 5.5
+# UE ModUI  Modular UI Widget System for Unreal Engine 5.5
 
 # Over view
 
@@ -19,15 +19,15 @@
 
 
 
-**UE-ModUI** is a modular, ready-to-use base widget system built for **Unreal Engine 5.5**.  
-Instead of spending 4 to 5 hours building a basic, functional menu from scratch every time you start a new game, you can simply import this system into your project and get straight to work.
+**UE-ModUI** is a modular ready to use base widget system built for **Unreal Engine 5.5**.  
+Instead of spending 4 to 5 hours building a basic functional menu from scratch every time you start a new game you can simply import this system into your project and get straigh to work
 
 ---
 
 ##  Live Demo
 
 Want to test it without opening Unreal Engine?  
-Download the Windows build from itch.io and run **`UE_ModUI.exe`**:  
+Download the Window build from itch.io and run **`UE_ModUI.exe`**:  
 👉 **[Play / Download UE-ModUI on itch.io](https://nadimoua.itch.io/ue-modui)**
 
 ---
@@ -35,8 +35,8 @@ Download the Windows build from itch.io and run **`UE_ModUI.exe`**:
 ##  Why I Made This
 
 After working on several game projects in Unreal Engine
-I realized I had never taken the time to build a truly clean complete and reusable menu system
-I got tired of redoing the same UI work over and over so I created **UE-ModUI**
+I realized I had never take the time to build a truly clean complete and reusable menu system
+I got tired of redoing the same UI work over and over so I creat **UE-ModUI**
 a solid foundation you can drop into any game project so your menus are ready right away
 
 ---
@@ -44,26 +44,26 @@ a solid foundation you can drop into any game project so your menus are ready ri
 ##  Tech Stack
 
 * **Engine:** Unreal Engine 5.5
-* **Languages:** Blueprints & C++
+* **Languages:** Blueprints & Cpp
 * **Plugins:** Common UI Plugin
 
 ---
 
-## 🚀 How to Run & Install
+## 🚀 How to Run and Install
 
-### Option 1: Try the Demo (Windows)
+### Option 1: Try the Demo (Window)
 1. Go to [nadimoua.itch.io/ue-modui](https://nadimoua.itch.io/ue-modui)
 2. Download the build
-3. Extract the files and run **`UE_ModUI.exe`**
+3. Extract the file and run **`UE_ModUI.exe`**
 
-### Option 2: Open as a Full Project in Unreal Engine
-1. Download or clone this GitHub repository
-2. Make sure the files are **uncompressed**
-3. Place the project folder inside your **Unreal Projects** directory
+### Option 2: Open as a Full Project in UE
+1. Download or clon this GitHub repo
+2. Make sure the files are **uncompresed**
+3. Place the project folder inside your **Unreal Project** directory
 4. Open the `.uproject` file with **Unreal Engine 5.5**
 
 ### Option 3: Import Only the Widget System Into Your Own Project
-1. First, open UE-ModUI as a project in Unreal Engine 5.5 (make sure the **Common UI** plugin is enabled in your own project as well).
+1. First, open UE ModUI as a project in Unreal Engine 5.5 (make sure the **Common UI** plugin is enabled in your own project as well).
 2. In the Content Browser, migrate/move these two folders into your own project's `Content` folder:
    * `mod_System`
    * `Movies`
@@ -74,16 +74,16 @@ Inside the `mod_System` folder, you will find several subfolders Here are the ke
 
 * **`widgets/`**  Contains the main demonstration widgets.
   * **`WB_MainMenu`**: The complete demo menu showcasing all integrated features.
-* **`Base_Widget/`**  Contains all the reusable building blocks designed to be easily dropped into any menu.
-  * **`WB_BaseButton_annimated`**: The core button of the modular system. Edit this single widget once, and **every button using it across your project updates automatically**
+* **`Base_Widget/`**  Contains all the reusable building block designed to be easily droped into any menu
+  * **`WB_BaseButton_annimated`**: The core buton of the modular system. Edit thi s single widget once and **every button using it across your project updates automatically**
   * The other widgets in this folder work the exact same way they are modular pieces meant to be combined to build full menus.
-* **`commonstyles/`**  Contains the Blueprints controlling the styling (buttons, text, etc.). You can customize them or add new style Blueprints to match your game's art direction
+* **`commonstyles/`**  Contains the Blueprints controlling the styling (buttons, text, etc.). You can customize them or add new style Blueprints tomatch your game's art direction
 
 ## Challenges & Bugs I Fixed
 
-* **Widget Animations:** I had never worked with Unreal Engine widget animations before, so figuring out how to animate menus and buttons cleanly was a big learning curve
+* **Widget Animation:** I had never worked with Unreal Engine widget animations before, so figuring out how to animate menus and buttons cleanlywas a big learning curve
 * **Shipping / Packaging for Windows:** I ran into issues when packaging the project for release
-Redownloading and reinstalling the Windows SDK for Unreal Engine fixed the shipping error
+Redownloading and reinstalling the WindowSDK for UnrealEngine fixed theshipping error
 
 ## AI Disclosure
 
